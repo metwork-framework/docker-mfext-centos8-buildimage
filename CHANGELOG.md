@@ -12,5 +12,6 @@
 - add libatomic (recent nodejs links with libatomic.so.1) (backport #115) (#116)
 - add gmp-devel and gmp.pc (for postgis 3.7.0)
 - build with gcc 14 (previously with gcc 11) (#123)
+- add libtool-ltdl-devel (for ImageMagick7 in layer scientific) (backport #125) (#126)
 
 
